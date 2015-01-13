@@ -1,1 +1,1 @@
-![ruby on rails 環境](images/rails_image.jpg)
+![ruby on rails 環境](wiki/images/rails_image.jpg)
