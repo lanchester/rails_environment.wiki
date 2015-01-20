@@ -12,6 +12,7 @@ redirect_to model_url(id: @model.id)
 * 指定した`controller`、`action`に再度リクエストを送信
 * `controller`のインスタンス変数は、リダイレクト先で新たに生成
 * `create`等の処理成功時に指定
+
 #### render
 * `controller`で処理した結果の出力先`View`を指定する
 * `controller`のインスタンス変数は、そのままViewに渡される
