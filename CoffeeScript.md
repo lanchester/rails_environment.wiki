@@ -17,5 +17,5 @@ class @Myclass
 ```coffeescript
 class @Myclass
   _hoge = 1  # privateな変数
-  _privateFunction = ->  # プライベートな関数
+  _privateFunction = ->  # privateな関数
 ```
