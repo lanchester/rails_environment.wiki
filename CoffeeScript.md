@@ -6,6 +6,7 @@
 # CoffeeScript
 class @Myclass
   myfunc: () ->
+    alert "hoge"
 
 @myobj = new Myclass()
 ```
