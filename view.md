@@ -1,24 +1,3 @@
-### 時間について
-`config/application.rb`にタイムゾーン設定を追加
-```ruby
-# 表示時のタイムゾーンをJSTに変更
-config.time_zone = 'Tokyo'
-# DB保存時のタイムゾーンをJSTに変更
-config.active_record.default_timezone = :local
-```
-
-タイムゾーン設定をしない場合、違うタイムゾーンの日時を取り出す場合
-```ruby
-User.first.created_at.to_s
-#=> "2015-02-02 03:37:05 UTC"
-
-User.first.created_at.in_time_zone('Tokyo').to_s
-#=> "2015-02-02 12:37:05 +0900"
-```
-
-
-
-
 #### 日時のフォーマットを変更する
 `config/initializers/time_formats.rb`に指定（なければファイルを追加）。
 ```ruby
@@ -40,6 +19,12 @@ Date::DATE_FORMATS[:default] = '%Y/%m/%d'
 
 > Time.now.to_s(:time)
  => "15:23:07" 
+```
+
+#### タイムゾーンを指定して時間表示
+```ruby
+User.first.created_at.in_time_zone('Tokyo').to_s
+#=> "2015-02-02 12:37:05 +0900"
 ```
 
 
