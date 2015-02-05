@@ -1,4 +1,4 @@
-##### railsでの時間の取り扱い
+### 時間について
 `config/application.rb`にタイムゾーン設定を追加
 ```ruby
 # 表示時のタイムゾーンをJSTに変更
