@@ -30,6 +30,11 @@ User.first.created_at.in_time_zone('Tokyo').to_s
 
 ##### 日付の比較について
 日付のみを比較する場合は指定した日の0時0分0秒を返す`beginning_of_day`メソッドが使えます。
+```ruby
+pry(main)> Time.now.beginning_of_day
+=> 2015-02-05 00:00:00 +0900
+
+```
 
 #### 複数行テキストを改行付きで表示
 ```ruby
