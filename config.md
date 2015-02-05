@@ -1,5 +1,5 @@
-# `config/application.rb`に関する設定
-
+# `application.rb`の設定
+`config/application.rb`に設定します。
 ### 言語
 ```ruby
 # ロケールを日本語に変更
