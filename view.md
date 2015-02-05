@@ -28,6 +28,9 @@ User.first.created_at.in_time_zone('Tokyo').to_s
 ```
 
 
+##### 日付の比較について
+日付のみを比較する場合は指定した日の0時0分0秒を返す`beginning_of_day`メソッドが使えます。
+
 #### 複数行テキストを改行付きで表示
 ```ruby
 simple_format(text)
