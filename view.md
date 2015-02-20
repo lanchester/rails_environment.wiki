@@ -45,3 +45,29 @@ pry(main)> Time.now.beginning_of_day == 5.minutes.from_now.beginning_of_day
 ```ruby
 simple_format(text)
 ```
+
+#### helperから複数行のタグを出力したい場合
+`helper`に分けたメソッドから`html`タグを出力する時、ネストされていても最後の一行しか出力されません。
+
+```ruby
+module HogehogeHelper
+  def hogehoge
+    content_tag 'span' do
+      image_tag('fugafuga.jpg')
+      image_tag('piyopiyo.jpg') # ←これしか出力されない
+    end
+  end
+end
+```
+
+この場合`concat`を使います。
+```ruby
+module HogehogeHelper
+  def hogehoge
+    content_tag 'span' do
+      concat image_tag('fugafuga.jpg')
+      concat image_tag('piyopiyo.jpg')
+    end
+  end
+end
+```
