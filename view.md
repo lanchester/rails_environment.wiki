@@ -58,6 +58,10 @@ module HogehogeHelper
     end
   end
 end
+
+# <span>
+#   <img src="/images/piyopiyo.jpg" alt="Piyopiyo">
+# </span>
 ```
 
 この場合`concat`を使います。
@@ -70,4 +74,9 @@ module HogehogeHelper
     end
   end
 end
+
+# <span>
+#   <img src="fugafuga.jpg" alt="Fugafuga">
+#   <img src="piyopiyo.jpg" alt="Piyopiyo">
+# </span>
 ```
