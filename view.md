@@ -76,7 +76,7 @@ module HogehogeHelper
 end
 
 # <span>
-#   <img src="fugafuga.jpg" alt="Fugafuga">
-#   <img src="piyopiyo.jpg" alt="Piyopiyo">
+#   <img src="images/fugafuga.jpg" alt="Fugafuga">
+#   <img src="images/piyopiyo.jpg" alt="Piyopiyo">
 # </span>
 ```
