@@ -3,7 +3,7 @@ Railsで関連レコード数を集計するには以下の２つの方法があ
 - counter_cache
 - counter_culture
 
-counter_cacheはRails3からの機能で、関連するテーブルのレコード数とカウントします
+counter_cacheはRails3からの機能で、関連するテーブルのレコード数をカウントします
 counter_cultureはgemで、counter_cacheよりも高機能です
 
 これらには以下の特徴があります
@@ -24,3 +24,7 @@ counter_cultureはgemで、counter_cacheよりも高機能です
 ```
 ここにSQLがはいる
 ```
+
+### counter_cultureを使うときの注意点
+counter_cultureは対象データ更新のトランザクションの外でカウント処理を行うため、テストを書く際に工夫が必要
+DBCleanerのことをここに書く
