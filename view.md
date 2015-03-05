@@ -43,7 +43,7 @@ pry(main)> Time.now.beginning_of_day == 5.minutes.from_now.beginning_of_day
 
 #### 複数行テキストを改行付きで表示
 ```ruby
-simple_format(text)
+simple_format(h(text)) # hはhtmlタグのエスケープ（html_escape）
 ```
 
 #### helperから複数行のタグを出力したい場合
