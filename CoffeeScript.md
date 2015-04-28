@@ -27,12 +27,13 @@ class @Myclass
 スマホ等タッチ可能なデバイスでは`click`イベントではなく`touchend`を使った方がレスポンスが良いが、`win8`などタッチ操作とマウス操作両方可能な場合にマウスでの操作ができなくなる。
 なのでスマホでは`touchend`を使い、`Windows`では`click`を使う。
 
-```coffeescript
-if 'ontouchstart' in window && navigator.platform.indexOf("Win") == -1
+```javascript
+if('ontouchstart' in window && navigator.platform.indexOf("Win") == -1){
   CLICK_EVENT = 'touchend'
-else
+} else {
   CLICK_EVENT = 'click'
-
-$(document).on CLICK_EVENT, ->
+}
+$(document).on(CLICK_EVENT, function(){
   hoge
+});
 ```
