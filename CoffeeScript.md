@@ -28,11 +28,9 @@ class @Myclass
 なのでスマホでは`touchend`を使い、`Windows`では`click`を使う。
 
 ```javascript
-if('ontouchstart' in window && navigator.platform.indexOf("Win") == -1){
-  CLICK_EVENT = 'touchend'
-} else {
-  CLICK_EVENT = 'click'
-}
+var onSP = 'ontouchstart' in window && navigator.platform.indexOf("Win") == -1;
+var CLICK_EVENT = onSP ? 'touchend' : 'click';
+
 $(document).on(CLICK_EVENT, function(){
   hoge
 });
